@@ -3,13 +3,13 @@
   "isRoot": true,
   "tools": {
     "jetbrains.resharper.globaltools": {
-      "version": "2026.3.0",
+      "version": "2026.3.1",
       "commands": [
         "jb"
       ]
     },
     "docfx": {
-      "version": "2.81.0",
+      "version": "2.82.0",
       "commands": [
         "docfx"
       ]
